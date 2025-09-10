@@ -1,0 +1,17 @@
+# Build directories
+/build/
+/CMakeFiles/
+/Makefile
+/CMakeCache.txt
+/cmake_install.cmake
+/libsgp4_lib.a
+/EagleSAT.exe
+
+# VSCode settings
+/.vscode/
+
+# Logs
+/logs/
+
+# Any local config files
+/config.json
